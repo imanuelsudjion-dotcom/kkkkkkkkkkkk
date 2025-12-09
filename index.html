@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kecak Bali – Budaya Lokal Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Particle -->
+<canvas id="particles"></canvas>
+
+<!-- NAV -->
+<nav>
+    <h1>Kecak Bali</h1>
+    <button id="audioBtn">Putar Audio</button>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+    <img src="/img/hero.jpg" id="heroImg" alt="Kecak Bali">
+    <div class="hero-text">
+        <h2 class="reveal">Tari Kecak</h2>
+        <p class="reveal">Seni, Ritual, dan Budaya Sakral Bali</p>
+    </div>
+</header>
+
+<!-- MATERI -->
+<section id="materi" class="container">
+    <h2 class="reveal">Materi Lengkap Kecak Bali</h2>
+
+    <div class="card reveal">
+        <img src="/img/kecak1.jpg" alt="">
+        <h3>Apa itu Tari Kecak?</h3>
+        <p>Tari Kecak adalah tarian tradisional Bali yang unik karena tidak menggunakan alat musik—melainkan suara puluhan penari laki-laki yang berteriak “cak cak cak” secara ritmis.</p>
+    </div>
+
+    <div class="card reveal">
+        <img src="/img/kecak2.jpg" alt="">
+        <h3>Fungsi dan Peran</h3>
+        <p>Tari Kecak tidak hanya pertunjukan seni, tetapi juga sarana ritual, simbol spiritualitas, serta bentuk ekspresi budaya masyarakat Bali.</p>
+    </div>
+
+    <div class="card reveal">
+        <img src="/img/kecak3.jpg" alt="">
+        <h3>Kecak Modern</h3>
+        <p>Seiring berkembangnya zaman, Tari Kecak juga dikemas dalam format wisata budaya yang lebih atraktif, namun tetap mempertahankan elemen sakralnya.</p>
+    </div>
+
+</section>
+
+<!-- MAP SECTION -->
+<section id="lokasi" class="container">
+    <h2 class="reveal">Lokasi Pertunjukan Populer</h2>
+
+    <div class="map-buttons">
+        <button class="mapBtn" data-map="uluwatu">Kecak Uluwatu</button>
+        <button class="mapBtn" data-map="gwk">GWK Cultural Park</button>
+        <button class="mapBtn" data-map="batu">Batu Bulan</button>
+    </div>
+
+    <div id="mapFrame" class="mapFrame reveal">
+        <p>Pilih lokasi untuk melihat peta.</p>
+    </div>
+</section>
+
+<!-- AUDIO -->
+<audio id="kecakAudio" src="audio/kecak.mp3" loop></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
